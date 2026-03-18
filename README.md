@@ -1,6 +1,6 @@
 # SQL Queries and Power BI Dashboard
 
-**SQL queries include:**
+**SQL queries I used include:**
 
 - JOINS 
 - UNION ALL
